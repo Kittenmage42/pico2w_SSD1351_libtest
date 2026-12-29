@@ -19,20 +19,20 @@ public:
 
     // --- wirken nur im Framebuffer (RAM) ---
     void clear(uint16_t color565 = 0x0000);
-    void setPixel(uint16_t x, uint16_t y, uint16_t color565);
+    void setPixel(int x, int y, uint16_t color565);
     void drawLine(int x1, int y1, int x2, int y2, uint16_t color565);
-    void drawRect(uint16_t x, uint16_t y, uint16_t w, uint16_t h, uint16_t color565);
-    void fillRect(uint16_t x, uint16_t y, uint16_t w, uint16_t h, uint16_t color565);
+    void drawRect(int x, int y, int w, int h, uint16_t color565);
+    void fillRect(int x, int y, int w, int h, uint16_t color565);
     void drawTriangle(int x1, int y1, int x2, int y2, int x3, int y3, uint16_t color565);
     void fillTriangle(int x1, int y1, int x2, int y2, int x3, int y3, uint16_t color565);
-    void drawChar(uint16_t x, uint16_t y, char c, uint16_t color565, uint8_t scale = 1);
-    void drawString(uint16_t x, uint16_t y, const char* s, uint16_t color565, uint8_t scale = 1);
+    void drawChar(int x, int y, char c, uint16_t color565, uint8_t scale = 1);
+    void drawString(int x, int y, const char* s, uint16_t color565, uint8_t scale = 1);
     // pixels: ARGB1555-Format (Bit 15 = 1 sichtbar, 0 transparent)
-    void drawImage(uint16_t x, uint16_t y, uint16_t w, uint16_t h,
+    void drawImage(int x, int y, int w, int h,
                    const uint16_t* pixels);
 
     // pixels: ARGB8565, 3 Bytes pro Pixel (A, RGB565_hi, RGB565_lo)
-    void drawImageAlpha(uint16_t x, uint16_t y, uint16_t w, uint16_t h,
+    void drawImageAlpha(int x, int y, int w, int h,
                         const uint8_t* pixels);
 
     // --- Buffer ans Display senden ---

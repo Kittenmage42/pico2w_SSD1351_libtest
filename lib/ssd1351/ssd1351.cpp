@@ -68,8 +68,8 @@ void SSD1351::clear(uint16_t color565) {
     }
 }
 
-void SSD1351::setPixel(uint16_t x, uint16_t y, uint16_t color565) {
-    if (x >= width_ || y >= height_) return;
+void SSD1351::setPixel(int x, int y, uint16_t color565) {
+    if (x < 0 || y < 0 || x >= width_ || y >= height_) return;
     size_t idx = ((size_t)y * width_ + x) * 2;
     buffer_[idx]     = color565 >> 8;
     buffer_[idx + 1] = color565 & 0xFF;
@@ -80,7 +80,7 @@ void SSD1351::drawLine(int x1, int y1, int x2, int y2, uint16_t color565) {
     int dy = -abs(y2 - y1), sy = y1 < y2 ? 1 : -1;
     int err = dx + dy;
     while (true) {
-        setPixel((uint16_t)x1, (uint16_t)y1, color565);
+        setPixel(x1, y1, color565);
         if (x1 == x2 && y1 == y2) break;
         int e2 = 2 * err;
         if (e2 >= dy) { err += dy; x1 += sx; }
@@ -88,16 +88,22 @@ void SSD1351::drawLine(int x1, int y1, int x2, int y2, uint16_t color565) {
     }
 }
 
-void SSD1351::drawRect(uint16_t x, uint16_t y, uint16_t w, uint16_t h, uint16_t color565) {
+void SSD1351::drawRect(int x, int y, int w, int h, uint16_t color565) {
     drawLine(x, y, x + w - 1, y, color565);
     drawLine(x, y + h - 1, x + w - 1, y + h - 1, color565);
     drawLine(x, y, x, y + h - 1, color565);
     drawLine(x + w - 1, y, x + w - 1, y + h - 1, color565);
 }
 
-void SSD1351::fillRect(uint16_t x, uint16_t y, uint16_t w, uint16_t h, uint16_t color565) {
-    for (uint16_t row = y; row < y + h; ++row)
-        for (uint16_t col = x; col < x + w; ++col)
+void SSD1351::fillRect(int x, int y, int w, int h, uint16_t color565) {
+    if (x < 0) { w += x; x = 0; }
+    if (y < 0) { h += y; y = 0; }
+    if (x + w > width_)  w = width_  - x;
+    if (y + h > height_) h = height_ - y;
+    if (w <= 0 || h <= 0) return;
+    
+    for (int row = y; row < y + h; ++row)
+        for (int col = x; col < x + w; ++col)
             setPixel(col, row, color565);
 }
 
@@ -119,13 +125,13 @@ void SSD1351::fillTriangle(int x1, int y1, int x2, int y2, int x3, int y3, uint1
             int w1 = edgeFunction(x3, y3, x1, y1, x, y);
             int w2 = edgeFunction(x1, y1, x2, y2, x, y);
             if ((w0 >= 0 && w1 >= 0 && w2 >= 0) || (w0 <= 0 && w1 <= 0 && w2 <= 0)) {
-                setPixel((uint16_t)x, (uint16_t)y, color565);
+                setPixel(x, y, color565);
             }
         }
     }
 }
 
-void SSD1351::drawChar(uint16_t x, uint16_t y, char c, uint16_t color565, uint8_t scale) {
+void SSD1351::drawChar(int x, int y, char c, uint16_t color565, uint8_t scale) {
     unsigned char idx = static_cast<unsigned char>(c);
     if (idx > 127) return; // nur Basic-ASCII abgedeckt
 
@@ -145,9 +151,9 @@ void SSD1351::drawChar(uint16_t x, uint16_t y, char c, uint16_t color565, uint8_
     }
 }
 
-void SSD1351::drawString(uint16_t x, uint16_t y, const char* s, uint16_t color565, uint8_t scale) {
-    uint16_t cursorX = x;
-    uint16_t cursorY = y;
+void SSD1351::drawString(int x, int y, const char* s, uint16_t color565, uint8_t scale) {
+    int cursorX = x;
+    int cursorY = y;
     while (*s) {
         if (*s == '\n') {
             cursorY += 8 * scale + 1;
@@ -160,51 +166,61 @@ void SSD1351::drawString(uint16_t x, uint16_t y, const char* s, uint16_t color56
     }
 }
 
-void SSD1351::drawImage(uint16_t x, uint16_t y, uint16_t w, uint16_t h,
-                        const uint16_t* pixels) {
-    for (uint16_t row = 0; row < h; ++row) {
-        if (y + row >= height_) break;
-        for (uint16_t col = 0; col < w; ++col) {
-            if (x + col >= width_) break;
-            uint16_t px = pixels[row * w + col];
-            if (!(px & 0x8000)) continue;  // transparent
+void SSD1351::drawImage(int x, int y, int w, int h, const uint16_t* pixels) {
+    for (int row = 0; row < h; ++row) {
+        int py = y + row;
+        if (py < 0) continue;
+        if (py >= height_) break;
+        for (int col = 0; col < w; ++col) {
+            int pxl = x + col;
+            if (pxl < 0) continue;
+            if (pxl >= width_) break;
 
+            uint16_t px = pixels[row * w + col];
+            if (!(px & 0x8000)) continue;
             uint8_t r = (px >> 10) & 0x1F;
             uint8_t g = (px >>  5) & 0x1F;
-            uint8_t b = (px >>  0) & 0x1F;
-            setPixel(x + col, y + row, (r << 11) | (g << 6) | b);
+            uint8_t b =  px        & 0x1F;
+            setPixel(pxl, py, (r << 11) | (g << 6) | b);
         }
     }
 }
 
-void SSD1351::drawImageAlpha(uint16_t x, uint16_t y, uint16_t w, uint16_t h,
-                             const uint8_t* pixels) {  // 3 Bytes pro Pixel
-    for (uint16_t row = 0; row < h; ++row) {
-        if (y + row >= height_) break;
-        for (uint16_t col = 0; col < w; ++col) {
-            if (x + col >= width_) break;
-            size_t i = (row * w + col) * 3;
-            uint8_t  a  = pixels[i];
-            uint16_t px = (pixels[i+1] << 8) | pixels[i+2];
+void SSD1351::drawImageAlpha(int x, int y, int w, int h, const uint8_t* pixels) {
+    // sichtbarer Ausschnitt des Bildes (in Bildkoordinaten)
+    int rowStart = std::max(0, -y);
+    int rowEnd   = std::min(h, (int)height_ - y);
+    int colStart = std::max(0, -x);
+    int colEnd   = std::min(w, (int)width_ - x);
 
-            if (a == 0) continue;  // voll transparent
+    for (int row = rowStart; row < rowEnd; ++row) {
+        for (int col = colStart; col < colEnd; ++col) {
+            const uint8_t* p = &pixels[((size_t)row * w + col) * 3];
+            uint8_t  a  = p[0];
+            if (a == 0) continue;                  // voll transparent
+
+            uint16_t px = (p[1] << 8) | p[2];
+            int sx = x + col;                      // Bildschirmkoordinaten
+            int sy = y + row;
+
             if (a == 255) {
-                setPixel(x + col, y + row, px);
-            } else {
-                // Alpha-Blending mit Framebuffer-Pixel
-                size_t   idx = ((size_t)(y + row) * width_ + (x + col)) * 2;
-                uint16_t bg  = (buffer_[idx] << 8) | buffer_[idx + 1];
-
-                uint8_t r1 = (px >> 11) & 0x1F, r2 = (bg >> 11) & 0x1F;
-                uint8_t g1 = (px >>  5) & 0x3F, g2 = (bg >>  5) & 0x3F;
-                uint8_t b1 =  px        & 0x1F, b2 =  bg        & 0x1F;
-
-                uint8_t r = (r1 * a + r2 * (255 - a)) / 255;
-                uint8_t g = (g1 * a + g2 * (255 - a)) / 255;
-                uint8_t b = (b1 * a + b2 * (255 - a)) / 255;
-
-                setPixel(x + col, y + row, (r << 11) | (g << 5) | b);
+                setPixel(sx, sy, px);
+                continue;
             }
+
+            // Alpha-Blending mit Framebuffer-Pixel
+            size_t   idx = ((size_t)sy * width_ + sx) * 2;
+            uint16_t bg  = (buffer_[idx] << 8) | buffer_[idx + 1];
+
+            uint8_t r1 = (px >> 11) & 0x1F, r2 = (bg >> 11) & 0x1F;
+            uint8_t g1 = (px >>  5) & 0x3F, g2 = (bg >>  5) & 0x3F;
+            uint8_t b1 =  px        & 0x1F, b2 =  bg        & 0x1F;
+
+            uint8_t r = (r1 * a + r2 * (255 - a)) / 255;
+            uint8_t g = (g1 * a + g2 * (255 - a)) / 255;
+            uint8_t b = (b1 * a + b2 * (255 - a)) / 255;
+
+            setPixel(sx, sy, (r << 11) | (g << 5) | b);
         }
     }
 }

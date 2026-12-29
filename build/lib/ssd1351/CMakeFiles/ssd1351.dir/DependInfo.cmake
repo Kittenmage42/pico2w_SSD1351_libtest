@@ -8,16 +8,17 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_ASM
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o"
-  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/custom_panic_function.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_platform_panic/custom_panic_function.S.o"
   )
 
 # Preprocessor definitions for this target.
@@ -33,6 +34,7 @@ set(CMAKE_TARGET_DEFINITIONS_ASM
   "LIB_PICO_DIVIDER_COMPILER=1"
   "LIB_PICO_DOUBLE=1"
   "LIB_PICO_DOUBLE_PICO=1"
+  "LIB_PICO_DOUBLE_PICO_DCP=1"
   "LIB_PICO_FLASH=1"
   "LIB_PICO_FLOAT=1"
   "LIB_PICO_FLOAT_PICO=1"
@@ -65,21 +67,24 @@ set(CMAKE_TARGET_DEFINITIONS_ASM
   "LIB_PICO_TIME_ADAPTER=1"
   "LIB_PICO_UTIL=1"
   "PICO_32BIT=1"
-  "PICO_BOARD=\"pico2_w\""
+  [[PICO_BOARD="pico2_w"]]
   "PICO_BUILD=1"
-  "PICO_CMAKE_BUILD_TYPE=\"Release\""
+  [[PICO_CMAKE_BUILD_TYPE="Release"]]
   "PICO_COPY_TO_RAM=0"
   "PICO_CXX_ENABLE_EXCEPTIONS=0"
   "PICO_NO_FLASH=0"
   "PICO_NO_HARDWARE=0"
   "PICO_ON_DEVICE=1"
   "PICO_RP2350=1"
+  "PICO_THREAD_LOCAL_MODE_PER_THREAD=1"
+  "PICO_THREAD_LOCAL_THREAD_POINTER_ARM_AEABI_CONFIRMED=1"
   "PICO_USE_BLOCKED_RAM=0"
+  "PICO_XIP_RAM=0"
   )
 
 # The include file search paths:
 set(CMAKE_ASM_TARGET_INCLUDE_PATH
-  "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/lib/ssd1351"
+  "/Users/oswin/pico/projects/pico2w_SSD1351_game/lib/ssd1351"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/include"
   "/Users/oswin/pico/pico-sdk/src/common/pico_stdlib_headers/include"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_gpio/include"
@@ -132,7 +137,9 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_multicore/include"
   "/Users/oswin/pico/pico-sdk/src/common/boot_picobin_headers/include"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/include"
   "/Users/oswin/pico/pico-sdk/src/rp2350/boot_stage2/include"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_thread_local/include"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/hardware_spi/include"
   )
 
@@ -146,6 +153,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/time.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/datetime.c.o.d"
+  "/Users/oswin/pico/pico-sdk/src/common/pico_util/fixed_bitset.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/fixed_bitset.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/fixed_bitset.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/pheap.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/common/pico_util/queue.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2350/pico_platform/platform.c.o.d"
@@ -167,6 +175,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o.d"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/cxa_guard.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/cxa_guard.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/cxa_guard.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o.d"
@@ -184,8 +193,9 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o.d"
+  "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_thread_local/thread_local.c" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_thread_local/thread_local.c.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_thread_local/thread_local.c.o.d"
   "/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/Users/oswin/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o.d"
-  "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/lib/ssd1351/ssd1351.cpp" "lib/ssd1351/CMakeFiles/ssd1351.dir/ssd1351.cpp.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/ssd1351.cpp.o.d"
+  "/Users/oswin/pico/projects/pico2w_SSD1351_game/lib/ssd1351/ssd1351.cpp" "lib/ssd1351/CMakeFiles/ssd1351.dir/ssd1351.cpp.o" "gcc" "lib/ssd1351/CMakeFiles/ssd1351.dir/ssd1351.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_ASM
-  "/Users/oswin/pico/pico-sdk/src/rp2350/boot_stage2/compile_time_choice.S" "/Users/oswin/pico/projects/pico2w_ssd1351_libtest/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default.dir/compile_time_choice.S.o"
+  "/Users/oswin/pico/pico-sdk/src/rp2350/boot_stage2/compile_time_choice.S" "/Users/oswin/pico/projects/pico2w_SSD1351_game/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default.dir/compile_time_choice.S.o"
   )
 set(CMAKE_ASM_COMPILER_ID "GNU")
 
@@ -16,7 +16,7 @@ set(CMAKE_ASM_COMPILER_ID "GNU")
 set(CMAKE_TARGET_DEFINITIONS_ASM
   "LIB_BOOT_STAGE2_HEADERS=1"
   "PICO_32BIT=1"
-  "PICO_BOARD=\"pico2_w\""
+  [[PICO_BOARD="pico2_w"]]
   "PICO_BUILD=1"
   "PICO_NO_HARDWARE=0"
   "PICO_ON_DEVICE=1"
